@@ -1,0 +1,1 @@
+# This is the frontend repo for LOCALHOST, project started on date 2/02/2026
